@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags de html</title>
+</head>
+
+<body>
+    <div id="pagina" style="background-color: white;">
+        <header>
+            <h1>Tags de HTML </h1>
+            <h3>Algumas <i>tags</i> que podem ser usadas em códigos no html-5 e exemplos de seu uso.</h3>
+        </header>
+        <main>
+            <ol>
+                <article>
+                    <li>
+                        <p>A tag <span style="background-color: black; color: white;">&lt;iframe&gt;</span> é usada para incorporar conteúdo de um outro URL
+                            (uma página web externa) dentro da página atual, agindo como uma "janela"
+                            que exibe um documento secundário sem interferir na estrutura principal do seu site.
+                            É usada para integrar vídeos do YouTube, mapas do Google Maps, anúncios, formulários
+                            e outros elementos interativos. para ser usada é necessário incorporar o link que
+                            deseja usar.</p>
+                        <p>EXEMPLO: </p>
+                        <div>
+                            <pre style="background-color: black; color: white;">
+                         &lt;iframe width="560" height="315" src="https://www.youtube.com/embed/NSB8CxJif5M?si=PrUW9M4djLDA-mkm"
+                           title="YouTube video player" frameborder="0"
+                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;
+                         &lt;/iframe&gt;
+                        </pre>
+                        </div>
+                        <p>O resultado deve se parecer com isso:</p>
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/NSB8CxJif5M?si=PrUW9M4djLDA-mkm"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </iframe>
+                    </li>
+                </article>
+                <br>
+                <article>
+                    <li>
+                        <p>A tag <span style="background-color: black; color: white;">&lt;figure&gt;</span> é usada para marcar
+                             conteúdo independente, como imagens, diagramas, fotos, trechos de código ou outras mídias, que fazem parte 
+                             do fluxo principal de um documento, mas que podem ser movidos sem afetar o conteúdo principal.
+                              Ela é frequentemente utilizada em conjunto com a tag &lt;figcaption&gt;</p>
+                        <p>EXEMPLO: </p>
+                        <div>
+                            <pre style="background-color: black; color: white;">
+                               &lt;figure&gt;
+                                  &lt;img src="imagens/infografico-sobre-o-hamburguer_23-2147590654.avif" alt="InfograficoHamburguer"&gt;
+                                  &lt;figcaption&gt;Um infográfico em inglês que explica a construção de um  &lt;cite&gt;hamburguer de fast food &lt;/cite&gt;.  &lt;/figcaption&gt;
+                               &lt;/figure&gt;
+                            </pre>
+                        </div>
+                        <p>O resultado deve se parecer com isso:</p>
+                        <figure>
+                            <img src="imagens/infografico-sobre-o-hamburguer_23-2147590654.avif" alt="InfograficoHamburguer">
+                            <figcaption>Um infográfico em inglês que explica a construção de um <cite>hamburguer de fast food</cite>. </figcaption>
+                        </figure>
+                    </li>
+                </article>
+                <br>
+                <article>
+                    <li>
+                        <p>A tag <span style="background-color: black; color: white;">&lt;button&gt;</span>
+                            serve para criar um botão que envia os dados de um formulário HTML para o servidor,
+                            quando clicado. Ao ser pressionado, o navegador coleta as informações dos campos
+                            do formulário e as envia para o URL especificado no atributo action do elemento 
+                            &lt;form&gt;, sendo este o comportamento padrão deste tipo de botão.  </p>
+                        <p>EXEMPLO: </p>
+                        <div>
+                            <pre style="background-color: black; color: white;">
+                         &lt;button type="submit"&gt; button &lt;button&gt;
+                        </pre>
+                        </div>
+                        <p>O resultado deve se parecer com isso:</p>
+                        <button type="submit">button</button>
+                    </li>
+                </article>
+            </ol>
+        </main>
+    </div>
+</body>
+
+</html>
